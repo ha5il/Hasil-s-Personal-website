@@ -39,7 +39,7 @@ const personSchema = {
     name: profile.name,
     additionalName: profile.additionalName,
     url: HOME_URL,
-    image: `${SITE_URL}/Hasil.png`,
+    image: `${SITE_URL}/Hasil.webp`,
     description: profile.tagline,
     homeLocation: {
         '@type': 'Place',

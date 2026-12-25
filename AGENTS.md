@@ -67,7 +67,7 @@ capability groups, technology lists. Change a fact there → run `npm run genera
 | `scripts/generate-og-images.mjs` | Renders 1200×630 OG card per project → `dist/og/` (build artifact) |
 | `scripts/seo-manifest.json` | Committed content-hash → lastmod map; owned by the generator |
 | `worker/` | Cloudflare Worker relaying the contact form by email (see Contact form section) |
-| `public/` | Generated crawl files, `robots.txt`, `site.webmanifest`, tech logos, photos (`.webp` used at runtime; `.png` originals kept as source), `og-image.jpg`, favicon/PWA icons, `_redirects` |
+| `public/` | Generated crawl files, `robots.txt`, `site.webmanifest`, tech logos, photos as `.webp` only (the editable `.png` originals live in `assets-src/`, not deployed), `og-image.jpg`, favicon/PWA icons, `_redirects` |
 
 Views consume data ONLY via mixin methods / profile.js, never duplicate content into a view.
 
@@ -145,7 +145,10 @@ Methods:
 - Home + Projects show a **gradient banner with the project's first letter**
   (`.project-banner` / `.project-initial`). The project detail page shows a similar banner.
 - **Profile photos:** components reference the optimized `public/Hasil*.webp`; the original
-  `.png` files stay in `public/` as the editable source (regenerate `.webp` from them if replaced).
+  `.png` files live in top-level `assets-src/`, which is not deployed. To replace a photo, update the
+  `.png` there and run `cwebp -q 82 assets-src/Hasil.png -o public/Hasil.webp` (same for the others;
+  `brew install webp`). The Person JSON-LD `image` is `/Hasil.webp`; `_redirects` sends old
+  `/Hasil.png` links to it.
 - **Social / OG images:** `public/og-image.jpg` (1200×630) is the default. **Project detail
   pages get a per-project card** `/og/project-<id>.jpg`, generated at deploy time by
   `scripts/generate-og-images.mjs` into `dist/og/` (a build artifact, not committed;

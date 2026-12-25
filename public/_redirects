@@ -6,3 +6,5 @@
 # Case variants of the resume page (CF Pages matches case-sensitively, so no loop).
 /hire-hasil /hire-Hasil 301
 /HIRE-HASIL /hire-Hasil 301
+# The photo is only served as .webp; older pages and shares still point at the .png.
+/Hasil.png /Hasil.webp 301

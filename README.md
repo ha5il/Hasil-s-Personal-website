@@ -58,6 +58,7 @@ src/
     Home.vue  Projects.vue  Project.vue
     Poems.vue  Poem.vue
     Quotes.vue  Quote.vue  HireHasil.vue
+assets-src/                # original photos, not deployed
 public/
   robots.txt  sitemap.xml  llms.txt  llms-full.txt
   *-logo.png               # tech stack logos for project cards
