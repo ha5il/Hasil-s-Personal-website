@@ -71,6 +71,11 @@ jobs:
           CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
         run: npm run build:seo
 
+      - name: 🧪 Smoke test the built site
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: npm run smoke
+
       - name: ☁️ Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
         with:

@@ -33,6 +33,9 @@ The site is updated rarely (~monthly), so reading the actual content files when 
   images** (`scripts/generate-og-images.mjs`). Needs a local Chrome (`puppeteer-core`; set
   `CHROME_PATH` to override). **This is the deploy command**: plain `build` ships an empty SPA
   shell with only the homepage's static tags. See the SEO section.
+- `npm run smoke`: smoke test of `dist/` (`scripts/smoke-test.mjs`). Run it after `build:seo`, not after plain
+  `build`. Checks head tags, JSON-LD, `<h1>`, unresolved components and local files on every page, then
+  mounts five pages in Chrome. Runs in CI; a failure blocks the deploy.
 - `npm run lint` / `npm run lint:fix` (ESLint v10 flat config in `eslint.config.js`;
   `@eslint/js` recommended + `eslint-plugin-vue` `flat/recommended`). Lint runs in CI before deploy.
   3 warnings are known/accepted (v-html on trusted content, 2 template shadows); don't add errors.
@@ -63,6 +66,7 @@ capability groups, technology lists. Change a fact there → run `npm run genera
 | `src/main.js` | App bootstrap; **selective** bootstrap-vue-next registration (see gotchas) |
 | `scripts/generate-seo-files.mjs` | Generates sitemap.xml + feed.xml + llms*.txt (owns them; deterministic via `seo-manifest.json`) |
 | `scripts/check-content.mjs` | CI consistency checker |
+| `scripts/smoke-test.mjs` | Post-build smoke test: checks every prerendered page in `dist/`, then opens a few in Chrome |
 | `scripts/prerender.mjs` | Post-build snapshot prerenderer (reads routes from `sitemap.xml`, + `/404`) |
 | `scripts/generate-og-images.mjs` | Renders 1200×630 OG card per project → `dist/og/` (build artifact) |
 | `scripts/seo-manifest.json` | Committed content-hash → lastmod map; owned by the generator |
@@ -241,7 +245,7 @@ route list**: generated pages and prerendered pages can't drift.
 
 **Deploy = GitHub Actions (`.github/workflows/deploy.yml`), NOT Cloudflare's own git build.**
 Cloudflare Pages' build container has no Chrome. On push to `vue`: lint → content check →
-generated-files freshness check → `build:seo` (build + prerender + OG cards) → `wrangler pages
+generated-files freshness check → `build:seo` (build + prerender + OG cards) → `npm run smoke` → `wrangler pages
 deploy dist` (Direct Upload) → `npm run indexnow` (non-fatal).
 - **IndexNow** (`scripts/indexnow.mjs`): after each deploy, POSTs every sitemap URL to api.indexnow.org so
   Bing/Yandex/Naver/Seznam (and DuckDuckGo/Yahoo/Ecosia, which use Bing) re-fetch promptly. The key is

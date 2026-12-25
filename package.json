@@ -13,6 +13,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "check": "node scripts/check-content.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
     "generate": "node scripts/generate-seo-files.mjs",
     "indexnow": "node scripts/indexnow.mjs"
   },
