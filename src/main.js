@@ -23,6 +23,7 @@ import {
 import App from './App.vue'
 import router from './router'
 
+import './assets/fonts/fonts.css'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import 'bootstrap-vue-next/dist/bootstrap-vue-next.css'
 
