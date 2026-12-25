@@ -119,6 +119,10 @@ Methods:
   **Import + register it in `main.js`** or it silently renders as an unknown element.
   After adding one, `npm run build && npm run prerender` and grep `dist/**/*.html` for `<b-`
   to confirm nothing unresolved remains.
+- **Production builds trim unused CSS** (PurgeCSS, `postcss.config.js`; `npm run dev` is not trimmed).
+  A class is kept only if it appears as a whole word in `index.html`, `src/` or bootstrap-vue-next. A
+  class that only exists in a computed string (`` `bg-${variant}` ``) must be added to the safelist
+  there, or it works in dev and loses its style in production.
 - **Tech → logo mapping:** a project's `technologies[]` strings resolve to logos via
   `'/' + tech.replace(/ /g,'').toLowerCase() + '-logo.png'` in `public/`
   (e.g. `'October CMS'` → `/octobercms-logo.png`). New tech → add the PNG (`npm run check` catches misses).

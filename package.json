@@ -25,6 +25,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@fullhuman/postcss-purgecss": "^9.1.0",
     "@vitejs/plugin-vue": "^6.1.2",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.14.0",
