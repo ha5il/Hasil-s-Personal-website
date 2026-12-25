@@ -71,7 +71,8 @@ capability groups, technology lists. Change a fact there → run `npm run genera
 | `scripts/generate-og-images.mjs` | Renders 1200×630 OG card per project → `dist/og/` (build artifact) |
 | `scripts/seo-manifest.json` | Committed content-hash → lastmod map; owned by the generator |
 | `worker/` | Cloudflare Worker relaying the contact form by email (see Contact form section) |
-| `public/` | Generated crawl files, `robots.txt`, `site.webmanifest`, tech logos, photos as `.webp` only (the editable `.png` originals live in `assets-src/`, not deployed), `og-image.jpg`, favicon/PWA icons, `_redirects` |
+| `public/` | Generated crawl files, `robots.txt`, `site.webmanifest`, tech logos, photos as `.webp` only (the editable `.png` originals live in `assets-src/`, not deployed), `og-image.jpg`, favicon/PWA icons, `_redirects`, `_headers` (security headers and caching; a new outside host for a frame, script, image or request must be added to its CSP) |
+| `src/assets/fonts/` | Self-hosted fonts (Latin subset) and their `@font-face` rules; a new weight or style needs a rule there |
 
 Views consume data ONLY via mixin methods / profile.js, never duplicate content into a view.
 
@@ -236,9 +237,6 @@ route list**: generated pages and prerendered pages can't drift.
   redirect. **Do not revert to `directory/index.html` output.**
 - `main.js` no longer has an artificial delay; `window.__PRERENDER_INJECTED` is still set by the
   prerenderer if tooling ever needs it.
-- The snapshot **blanks the text of every `.material-icons` element** (icon ligature names like
-  `work` would otherwise read as page copy to text-only crawlers). Live icons are unaffected
-  because the client re-mounts fresh over the snapshot.
 
 > ⚠️ Plain `npm run build` overwrites `dist/` with the un-prerendered SPA. Deploy the output of
 > `build:seo`, **not** plain `build`.
@@ -282,5 +280,7 @@ deploy dist` (Direct Upload) → `npm run indexnow` (non-fatal).
 (`Hasil*.webp`), the footer quote (`getRandomQuote()`, now a keyboard-accessible router-link),
 the `page` route transition, and the global print rules. `main.js` registers ONLY the
 bootstrap-vue-next components/directives the templates use (directive names drop the leading `v`:
-`vBTooltip` → `v-b-tooltip`). Decorative `material-icons` carry `aria-hidden="true"`; theme
+`vBTooltip` → `v-b-tooltip`). Icons are inline SVG: `<app-icon name="..." />` (`src/components/AppIcon.vue`), with
+the paths in `src/icons.js`; an icon name used anywhere, `titleIcon` included, must exist there or it
+renders empty. They carry `aria-hidden="true"`; theme
 buttons have aria-labels; focus styles use `:focus-visible` (don't remove outlines).
