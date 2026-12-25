@@ -6,7 +6,7 @@
 
 name = "hasil-contact"
 main = "contact-worker.js"
-compatibility_date = "2026-06-01"
+compatibility_date = "2026-12-17"
 
 # Same-zone route: the site fetches /api/contact with no CORS complexity.
 routes = [
