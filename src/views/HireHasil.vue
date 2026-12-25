@@ -175,7 +175,7 @@
             <span class="timeline-period">{{ profile.education.period }}</span>
           </div>
           <div class="timeline-role">
-            {{ profile.education.school }} — {{ profile.education.place }}
+            {{ profile.education.school }}, {{ profile.education.place }}
           </div>
         </div>
       </section>
@@ -263,7 +263,7 @@
         </b-row>
       </section>
 
-      <!-- Contact (screen only — hidden in print) -->
+      <!-- Contact (screen only, hidden in print) -->
       <section
         id="contact"
         class="resume-section d-print-none"
@@ -356,7 +356,7 @@
           >
             <app-icon name="check_circle" />
             <p>
-              Thank you, {{ contactForm.name || 'friend' }} — your message is on its way.
+              Thank you, {{ contactForm.name || 'friend' }}. Your message is on its way.
               I usually reply within a day or two.
             </p>
           </div>
@@ -386,7 +386,7 @@ export default {
         {
           icon: "phone_iphone",
           title: "Software Engineer",
-          desc: "Backend & APIs (Laravel, Node.js, Deno), React Native + Expo with native modules in Swift/Kotlin, Cloudflare Workers and AWS — full-stack in JavaScript/TypeScript, from APIs to mobile to cloud.",
+          desc: "Backend & APIs (Laravel, Node.js, Deno), React Native + Expo with native modules in Swift/Kotlin, Cloudflare Workers and AWS. Full-stack in JavaScript/TypeScript, from APIs to mobile to cloud.",
         },
         {
           icon: "electrical_services",
@@ -396,7 +396,7 @@ export default {
         {
           icon: "edit",
           title: "Creative Writer",
-          desc: "Author of original poems and quotes. Writing is how I think — precise, layered, and built to leave an impression.",
+          desc: "Author of original poems and quotes. Writing is how I think: precise, layered, and built to leave an impression.",
         },
         {
           icon: "handshake",
@@ -404,7 +404,7 @@ export default {
           desc: "Led cross-functional teams, mentored developers, handled client relationships, and delivered across cultures and time zones.",
         },
       ],
-      // Facts come from src/content/profile.js — the single source of truth.
+      // Facts come from src/content/profile.js, the single source of truth.
       timeline: profile.career.map((c) => ({
         title: c.title,
         role: c.role,
@@ -427,7 +427,7 @@ export default {
     this.applySeo({
       title: "Hire Hasil | Engineer, Creator & Leader",
       description:
-        "Hasil Paudyal — App Development Manager, Electrical Engineer, IoT builder, and poet from Nepal. Experienced across mobile apps, cloud backends, hardware, and creative writing.",
+        "Hasil Paudyal: App Development Manager, Electrical Engineer, IoT builder, and poet from Nepal. Experienced across mobile apps, cloud backends, hardware, and creative writing.",
       image: "https://hasilpaudyal.com.np/og-image.jpg",
       keywords:
         "Hire Hasil Paudyal, App Development Manager, React Native, Expo, Electrical Engineer, IoT, Poetry, Laravel, AWS, Nepal",
@@ -922,7 +922,7 @@ export default {
 
     .card { box-shadow: none; }
 
-    // Chips/dots rely on backgrounds that printers drop — keep outlines only
+    // Chips/dots rely on backgrounds that printers drop, keep outlines only
     .contact-chip { border: 1px solid #bbb; }
     .dim-icon { background: #eee !important; .app-icon { color: #111; } }
     .timeline-dot { box-shadow: 0 0 0 3px #444; background: #fff !important; }

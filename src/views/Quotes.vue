@@ -61,7 +61,7 @@ export default {
   },
   created() {
     const title = "Quotes by Hasil Paudyal | Original Quotes & Reflections";
-    const description = "Original quotes and reflections written by Hasil Paudyal — short thoughts on life, ambition, genius and wordplay from a Nepali engineer and poet.";
+    const description = "Original quotes and reflections written by Hasil Paudyal: short thoughts on life, ambition, genius and wordplay from a Nepali engineer and poet.";
     this.applySeo({
       title,
       description,

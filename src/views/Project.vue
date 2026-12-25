@@ -41,7 +41,7 @@
           >
             <h2 class="h6 mb-1">
               My contribution
-              <small class="opacity-75">— share of each area's work done by me</small>
+              <small class="opacity-75">(share of each area's work done by me)</small>
             </h2>
             <div
               v-for="(level, area) in project.contributionLevels"

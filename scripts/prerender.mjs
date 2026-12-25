@@ -3,13 +3,13 @@
 // Why snapshot (and not SSR): the app reads window/localStorage/matchMedia in
 // created()/mounted(), and mounts with createApp().mount() (not hydration).
 // Running it in a real headless browser avoids SSR crashes, and because the
-// client re-mounts fresh over the snapshot, all event listeners re-attach —
+// client re-mounts fresh over the snapshot, all event listeners re-attach,
 // so click handlers etc. keep working. SSR/hydration would break them.
 //
 // What it does: serves dist/, visits every URL listed in public/sitemap.xml in
 // headless Chrome, waits for the app to inject its per-route <head> tags
 // (the `seo-ready` event), then writes the fully-rendered HTML back as a flat
-// file — dist/quotes.html, dist/project/12/slug.html (see the write below for
+// file: dist/quotes.html, dist/project/12/slug.html (see the write below for
 // why flat and not directory/index.html). Social crawlers + Bing then get
 // correct per-page title/description/OG/JSON-LD without running any JS.
 //
@@ -91,7 +91,7 @@ function startServer(shell) {
 
 async function run() {
   if (!existsSync(join(DIST, 'index.html'))) {
-    throw new Error('dist/index.html missing — run `npm run build` first.')
+    throw new Error('dist/index.html missing, run `npm run build` first.')
   }
 
   // Snapshot the pristine shell before the loop starts overwriting index.html.
@@ -118,7 +118,7 @@ async function run() {
     // Mark the run as a prerender BEFORE any app code executes, and latch the
     // `seo-ready` event. Presence of <link rel="canonical"> is NOT a usable
     // signal: the SPA fallback below serves dist/index.html, which after the
-    // homepage is prerendered already contains the homepage's canonical — so a
+    // homepage is prerendered already contains the homepage's canonical, so a
     // presence check passes instantly on every later route and gates nothing.
     await page.evaluateOnNewDocument(() => {
       window.__PRERENDER_INJECTED = true
@@ -142,7 +142,7 @@ async function run() {
       ok++
       console.log(`  ✓ ${route}`)
     } catch (err) {
-      console.error(`  ✗ ${route} — ${err.message}`)
+      console.error(`  ✗ ${route}: ${err.message}`)
     } finally {
       await page.close()
     }

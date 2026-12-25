@@ -62,7 +62,7 @@ export default {
   },
   created() {
     const title = "Poems by Hasil Paudyal | Original English Poetry";
-    const description = "Original poems by Hasil Paudyal — acrostic, philosophical and lyrical pieces in English, written by a Nepali engineer, app developer and poet.";
+    const description = "Original poems by Hasil Paudyal: acrostic, philosophical and lyrical pieces in English, written by a Nepali engineer, app developer and poet.";
     this.applySeo({
       title,
       description,

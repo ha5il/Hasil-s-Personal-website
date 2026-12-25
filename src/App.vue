@@ -244,13 +244,13 @@ export default {
       showBgAnim: true,
       avatarImage: '/Hasil-Shobha.webp',
       allThemes: [
-        // Light themes — primary is dark (text), secondary is accent (titles, nav)
+        // Light themes: primary is dark (text), secondary is accent (titles, nav)
         { darkMode: false, primary: "#7A1C22", secondary: "#B8860B", label: "Claret & Gold" },
         { darkMode: false, primary: "#1B2E4A", secondary: "#2E7DA8", label: "Navy & Steel" },
         { darkMode: false, primary: "#3D1F0A", secondary: "#2E8B8B", label: "Espresso & Teal" },
         { darkMode: false, primary: "#1E4D2B", secondary: "#A0690A", label: "Forest & Amber" },
         { darkMode: false, primary: "#4A1A5E", secondary: "#A0527A", label: "Plum & Rose" },
-        // Dark themes — primary is bright (text on dark bg), secondary is accent
+        // Dark themes: primary is bright (text on dark bg), secondary is accent
         { darkMode: true, primary: "#F5A623", secondary: "#E07B5D", label: "Amber & Coral" },
         { darkMode: true, primary: "#44C8BE", secondary: "#5BB89A", label: "Aqua & Seafoam" },
         { darkMode: true, primary: "#8B9FE8", secondary: "#B87FCC", label: "Periwinkle & Orchid" },
@@ -424,11 +424,11 @@ a,
 }
 
 // Route transition: quick fade + slight upward slide. Cards ride in a touch
-// further via card-in for depth. No `appear` — initial load (and prerender
+// further via card-in for depth. No `appear`: initial load (and prerender
 // snapshots) render instantly; only in-app navigation animates.
 // Card wrappers are real <a> elements, not click-handler divs: the list pages
 // are prerendered, and without anchors Google has no crawl path to the ~40
-// project/quote/poem detail pages (they sat in "Discovered – currently not
+// project/quote/poem detail pages (they sat in "Discovered - currently not
 // indexed", never crawled). Also makes the cards keyboard-reachable.
 .card-link {
   display: block;
@@ -557,7 +557,7 @@ a,
     height: auto;
     border-radius: 0px !important;
     width: 100% !important;
-    // Force GPU compositing — prevents sub-pixel jitter during momentum scroll on iOS
+    // Force GPU compositing, prevents sub-pixel jitter during momentum scroll on iOS
     transform: translateZ(0);
     -webkit-transform: translateZ(0);
 
@@ -619,7 +619,7 @@ h1, h2, h3, h4, h5, h6,
   font-weight: 700;
 }
 
-// Global icon alignment — match surrounding text baseline
+// Global icon alignment: match surrounding text baseline
 .app-icon {
   vertical-align: middle;
   font-size: 1.2em;
@@ -630,7 +630,7 @@ h1, h2, h3, h4, h5, h6,
   display: inline-block;
 }
 
-// Lora — all literary / creative content
+// Lora: all literary / creative content
 .card-text-poem,
 .card-text-poem span,
 footer span,
@@ -937,7 +937,7 @@ h4, h5 {
   letter-spacing: 0.2px;
 }
 
-// Tooltips — use theme primary as bg, global-bg as text (auto-adapts light/dark)
+// Tooltips: use theme primary as bg, global-bg as text (auto-adapts light/dark)
 // !important needed: Bootstrap's .tooltip rule loads later and resets these vars
 .tooltip {
   --bs-tooltip-bg: var(--global-primary-color) !important;
@@ -986,7 +986,7 @@ h4, h5 {
   body { background: #fff !important; }
 }
 
-// Popovers — theme-aware surface
+// Popovers: theme-aware surface
 .popover {
   --bs-popover-bg: var(--global-card-bg);
   --bs-popover-header-bg: var(--global-primary-color);
