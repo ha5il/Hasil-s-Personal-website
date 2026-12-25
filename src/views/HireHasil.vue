@@ -22,10 +22,7 @@
           </p>
           <div class="resume-contact-strip">
             <span class="contact-chip">
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >place</i> {{ profile.location }}
+              <app-icon name="place" /> {{ profile.location }}
             </span>
             <a
               class="contact-chip"
@@ -46,10 +43,7 @@
               target="_blank"
               rel="noopener"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >code</i> GitHub
+              <app-icon name="code" /> GitHub
             </a>
             <a
               class="contact-chip"
@@ -69,10 +63,7 @@
               href="#contact"
               @click.prevent="scrollToContact"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >mail</i> Contact me
+              <app-icon name="mail" /> Contact me
             </a>
           </div>
         </div>
@@ -81,10 +72,7 @@
       <!-- Summary -->
       <section class="resume-section">
         <h4 class="section-label">
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >person</i>
+          <app-icon name="person" />
           Summary
         </h4>
         <p class="resume-summary">
@@ -95,10 +83,7 @@
       <!-- Core strengths -->
       <section class="resume-section">
         <h4 class="section-label">
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >auto_awesome</i>
+          <app-icon name="auto_awesome" />
           Core Strengths
         </h4>
         <b-row>
@@ -111,10 +96,7 @@
           >
             <div class="strength-item">
               <div class="dim-icon">
-                <i
-                  aria-hidden="true"
-                  class="material-icons"
-                >{{ dim.icon }}</i>
+                <app-icon :name="dim.icon" />
               </div>
               <div>
                 <h5 class="dim-title">
@@ -132,10 +114,7 @@
       <!-- Experience -->
       <section class="resume-section">
         <h4 class="section-label">
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >timeline</i>
+          <app-icon name="timeline" />
           Experience
         </h4>
         <div class="timeline-container">
@@ -187,10 +166,7 @@
       <!-- Education -->
       <section class="resume-section">
         <h4 class="section-label">
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >school</i>
+          <app-icon name="school" />
           Education
         </h4>
         <div class="education-item">
@@ -207,10 +183,7 @@
       <!-- Capabilities -->
       <section class="resume-section">
         <h4 class="section-label">
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >construction</i>
+          <app-icon name="construction" />
           What I Can Do For You
         </h4>
         <b-row>
@@ -223,7 +196,10 @@
           >
             <b-card class="h-100">
               <div class="skill-card-header">
-                <i class="material-icons skill-icon">{{ skillData.icon }}</i>
+                <app-icon
+                  :name="skillData.icon"
+                  class="skill-icon"
+                />
                 <b-card-title>{{ skillData.title }}</b-card-title>
               </div>
               <b-card-text>
@@ -293,10 +269,7 @@
         class="resume-section d-print-none"
       >
         <h4 class="section-label">
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >mail</i>
+          <app-icon name="mail" />
           Get In Touch
         </h4>
         <b-card class="contact-card">
@@ -359,10 +332,7 @@
               class="contact-submit"
               :disabled="contactStatus === 'sending'"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >send</i>
+              <app-icon name="send" />
               {{ contactStatus === 'sending' ? 'Sending…' : 'Send message' }}
             </button>
             <p
@@ -384,10 +354,7 @@
             class="contact-success"
             role="status"
           >
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >check_circle</i>
+            <app-icon name="check_circle" />
             <p>
               Thank you, {{ contactForm.name || 'friend' }} — your message is on its way.
               I usually reply within a day or two.
@@ -610,7 +577,7 @@ export default {
       padding: 4px 14px;
       transition: opacity 0.2s, transform 0.2s;
 
-      .material-icons { font-size: 1rem; color: var(--global-secondary-color); }
+      .app-icon { font-size: 1rem; color: var(--global-secondary-color); }
 
       &:hover { opacity: 0.75; transform: translateY(-1px); }
     }
@@ -620,7 +587,7 @@ export default {
       border: none;
       background: linear-gradient(135deg, var(--global-primary-color), var(--global-secondary-color));
 
-      .material-icons { color: #fff; }
+      .app-icon { color: #fff; }
     }
   }
 
@@ -642,7 +609,7 @@ export default {
     gap: 8px;
     font-size: 1.15rem;
 
-    .material-icons {
+    .app-icon {
       font-size: 1.3rem;
       vertical-align: middle;
       color: var(--global-secondary-color);
@@ -665,7 +632,7 @@ export default {
       justify-content: center;
       flex-shrink: 0;
 
-      .material-icons {
+      .app-icon {
         color: #fff;
         font-size: 1.4rem;
       }
@@ -903,7 +870,7 @@ export default {
       &:disabled { opacity: 0.6; }
       &:hover:not(:disabled) { transform: translateY(-1px); }
 
-      .material-icons { font-size: 1.1rem; }
+      .app-icon { font-size: 1.1rem; }
     }
 
     .contact-error {
@@ -919,7 +886,7 @@ export default {
     gap: 12px;
     color: var(--global-primary-color);
 
-    .material-icons {
+    .app-icon {
       color: #28a745;
       font-size: 2rem;
     }
@@ -957,7 +924,7 @@ export default {
 
     // Chips/dots rely on backgrounds that printers drop — keep outlines only
     .contact-chip { border: 1px solid #bbb; }
-    .dim-icon { background: #eee !important; .material-icons { color: #111; } }
+    .dim-icon { background: #eee !important; .app-icon { color: #111; } }
     .timeline-dot { box-shadow: 0 0 0 3px #444; background: #fff !important; }
     .timeline-tags .badge {
       background: #fff !important;

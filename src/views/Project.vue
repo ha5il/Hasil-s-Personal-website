@@ -18,10 +18,7 @@
               target="_blank"
               title="Visit Website"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >launch</i>
+              <app-icon name="launch" />
             </b-link>
             <b-badge
               v-show="project.sourceCode"
@@ -32,10 +29,7 @@
               aria-label="View Source Code"
             >
               Source Code
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >launch</i>
+              <app-icon name="launch" />
             </b-badge>
           </div>
           <div class="project-detail-banner mb-3">
@@ -74,10 +68,7 @@
             :key="idx"
           >
             <h2 class="h5 text-info">
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >{{ detail.titleIcon }}</i>
+              <app-icon :name="detail.titleIcon" />
               {{ detail.title }}
             </h2>
             <p
@@ -245,7 +236,7 @@ export default {
         color: var(--global-secondary-color);
       }
 
-      .material-icons {
+      .app-icon {
         vertical-align: middle;
       }
 
@@ -255,7 +246,7 @@ export default {
         color: #ffffff;
         margin-top: 10px;
 
-        .material-icons {
+        .app-icon {
           font-size: 100%;
           margin-left: 2px;
           vertical-align: bottom;
@@ -275,7 +266,7 @@ export default {
         padding: 8px 0px;
       }
 
-      .material-icons {
+      .app-icon {
         vertical-align: bottom;
       }
     }

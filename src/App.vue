@@ -103,56 +103,38 @@
               to="/"
               exact-active-class="active"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >home</i>Home
+              <app-icon name="home" />Home
             </b-nav-item>
             <b-nav-item
               to="/projects"
               exact-active-class="active"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >all_inbox</i>Projects
+              <app-icon name="all_inbox" />Projects
             </b-nav-item>
             <b-nav-item
               to="/quotes"
               exact-active-class="active"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >record_voice_over</i>Quotes
+              <app-icon name="record_voice_over" />Quotes
             </b-nav-item>
             <b-nav-item
               to="/poems"
               exact-active-class="active"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >import_contacts</i>Poems
+              <app-icon name="import_contacts" />Poems
             </b-nav-item>
             <b-nav-item
               to="/hire-Hasil"
               exact-active-class="active"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >work</i>Hire Me
+              <app-icon name="work" />Hire Me
             </b-nav-item>
             <b-nav-item
               v-if="navBackShow && navBackTo"
               class="back"
               :to="navBackTo"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >arrow_back</i>
+              <app-icon name="arrow_back" />
             </b-nav-item>
           </b-nav>
           <router-view v-slot="{ Component }">
@@ -192,18 +174,12 @@
             class="theme-picker-panel"
           >
             <div class="theme-panel-header">
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >palette</i> Themes
+              <app-icon name="palette" /> Themes
             </div>
 
             <div class="theme-group-section">
               <div class="theme-group-label">
-                <i
-                  aria-hidden="true"
-                  class="material-icons"
-                >wb_sunny</i> Light
+                <app-icon name="wb_sunny" /> Light
               </div>
               <div class="theme-swatches">
                 <button
@@ -220,10 +196,7 @@
 
             <div class="theme-group-section">
               <div class="theme-group-label">
-                <i
-                  aria-hidden="true"
-                  class="material-icons"
-                >dark_mode</i> Dark
+                <app-icon name="dark_mode" /> Dark
               </div>
               <div class="theme-swatches">
                 <button
@@ -246,10 +219,7 @@
           :aria-expanded="isThemeBtnsVisible ? 'true' : 'false'"
           @click="isThemeBtnsVisible = !isThemeBtnsVisible"
         >
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >{{ isThemeBtnsVisible ? 'close' : 'palette' }}</i>
+          <app-icon :name="isThemeBtnsVisible ? 'close' : 'palette'" />
         </button>
       </div>
     </b-container>
@@ -607,7 +577,7 @@ a,
     color: #ffffff !important;
   }
 
-  .material-icons {
+  .app-icon {
     font-size: 1rem;
     line-height: 1;
     flex-shrink: 0;
@@ -650,10 +620,13 @@ h1, h2, h3, h4, h5, h6,
 }
 
 // Global icon alignment — match surrounding text baseline
-.material-icons {
+.app-icon {
   vertical-align: middle;
   font-size: 1.2em;
-  line-height: 1;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  flex-shrink: 0;
   display: inline-block;
 }
 
@@ -837,7 +810,7 @@ footer {
   padding-bottom: 8px;
   border-bottom: 1px solid var(--global-shadow-color);
 
-  .material-icons { font-size: 1rem; }
+  .app-icon { font-size: 1rem; }
 }
 
 .theme-group-section {
@@ -859,7 +832,7 @@ footer {
   gap: 4px;
   margin-bottom: 7px;
 
-  .material-icons { font-size: 0.85rem; }
+  .app-icon { font-size: 0.85rem; }
 }
 
 .theme-swatches {
@@ -914,7 +887,7 @@ footer {
     outline-offset: 2px;
   }
 
-  .material-icons { font-size: 1.25rem; }
+  .app-icon { font-size: 1.25rem; }
 }
 
 .breadcrumb {

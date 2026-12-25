@@ -35,10 +35,7 @@
         <!-- Who am I? -->
         <b-card class="mb-4 section-card">
           <b-card-title>
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >sentiment_satisfied_alt</i>
+            <app-icon name="sentiment_satisfied_alt" />
             Who am I?
           </b-card-title>
           <b-card-text class="justified bio-text">
@@ -49,10 +46,7 @@
         <!-- Skills Rings -->
         <b-card class="mb-4 section-card skills-section">
           <b-card-title>
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >equalizer</i>
+            <app-icon name="equalizer" />
             Skills Overview
           </b-card-title>
           <b-row class="g-4 justify-content-center">
@@ -84,10 +78,7 @@
                   />
                 </svg>
                 <div class="ring-inner">
-                  <i
-                    aria-hidden="true"
-                    class="material-icons"
-                  >{{ skill.icon }}</i>
+                  <app-icon :name="skill.icon" />
                   <strong>{{ skill.percent }}%</strong>
                 </div>
               </div>
@@ -101,10 +92,7 @@
         <!-- What do I do? -->
         <b-card class="mb-4 section-card">
           <b-card-title>
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >work</i>
+            <app-icon name="work" />
             What do I do?
           </b-card-title>
           <div class="career-list">
@@ -134,19 +122,13 @@
         <!-- Highlighted Projects -->
         <b-card class="mb-4 section-card">
           <b-card-title>
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >all_inbox</i>
+            <app-icon name="all_inbox" />
             Highlighted Projects
             <router-link
               class="float-end view-all-btn"
               to="/projects"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >arrow_forward</i>
+              <app-icon name="arrow_forward" />
             </router-link>
           </b-card-title>
           <b-row class="g-3">
@@ -225,10 +207,7 @@
         <!-- What can I do? -->
         <b-card class="mb-4 section-card">
           <b-card-title>
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >help</i>
+            <app-icon name="help" />
             What can I do?
           </b-card-title>
           <div class="capabilities-grid">
@@ -237,7 +216,10 @@
               :key="item.text"
               class="cap-item"
             >
-              <i class="material-icons cap-icon">{{ item.icon }}</i>
+              <app-icon
+                :name="item.icon"
+                class="cap-icon"
+              />
               <span>{{ item.text }}</span>
             </div>
           </div>
@@ -246,19 +228,13 @@
         <!-- Best Quotes -->
         <b-card class="mb-4 section-card">
           <b-card-title>
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >star</i>
+            <app-icon name="star" />
             Best Quotes
             <router-link
               class="float-end view-all-btn"
               to="/quotes"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >arrow_forward</i>
+              <app-icon name="arrow_forward" />
             </router-link>
           </b-card-title>
           <b-row class="g-3">
@@ -274,7 +250,10 @@
               >
                 <b-card class="quote-card mb-3">
                   <div class="quote-banner mb-3">
-                    <i class="material-icons quote-banner-icon">format_quote</i>
+                    <app-icon
+                      name="format_quote"
+                      class="quote-banner-icon"
+                    />
                   </div>
                   <b-card-text>
                     <span
@@ -291,19 +270,13 @@
         <!-- Best Poems -->
         <b-card class="mb-4 section-card">
           <b-card-title>
-            <i
-              aria-hidden="true"
-              class="material-icons"
-            >favorite</i>
+            <app-icon name="favorite" />
             Best Poems
             <router-link
               class="float-end view-all-btn"
               to="/poems"
             >
-              <i
-                aria-hidden="true"
-                class="material-icons"
-              >arrow_forward</i>
+              <app-icon name="arrow_forward" />
             </router-link>
           </b-card-title>
           <b-row class="g-3">
@@ -319,10 +292,16 @@
               >
                 <b-card class="poem-card text-center mb-3">
                   <div class="poem-banner mb-3">
-                    <i class="material-icons poem-banner-icon">auto_stories</i>
+                    <app-icon
+                      name="auto_stories"
+                      class="poem-banner-icon"
+                    />
                   </div>
                   <b-card-title>
-                    <i class="material-icons poem-title-icon">auto_stories</i>
+                    <app-icon
+                      name="auto_stories"
+                      class="poem-title-icon"
+                    />
                     {{ poem.name }}
                   </b-card-title>
                   <b-card-text>
@@ -628,7 +607,7 @@ export default {
   .card-title {
     color: var(--global-secondary-color);
     margin-bottom: 1.25rem;
-    .material-icons { vertical-align: top; }
+    .app-icon { vertical-align: top; }
   }
 
   .card-text {
@@ -653,7 +632,7 @@ export default {
     transition: transform 0.2s, background-color 0.2s;
     margin-top: 1px;
 
-    .material-icons { font-size: 1rem; padding: 0; }
+    .app-icon { font-size: 1rem; padding: 0; }
 
     &:hover {
       transform: translateX(3px);
@@ -702,7 +681,7 @@ export default {
       justify-content: center;
       gap: 2px;
 
-      .material-icons { font-size: 1.1rem; color: var(--global-primary-color); }
+      .app-icon { font-size: 1.1rem; color: var(--global-primary-color); }
       strong          { font-size: 0.7rem; font-weight: 700; color: var(--global-primary-color); }
     }
 

@@ -19,10 +19,16 @@
         >
           <b-card class="mb-3">
             <div class="poem-banner mb-3">
-              <i class="material-icons poem-banner-icon">auto_stories</i>
+              <app-icon
+                name="auto_stories"
+                class="poem-banner-icon"
+              />
             </div>
             <b-card-title>
-              <i class="material-icons poem-title-icon">auto_stories</i>
+              <app-icon
+                name="auto_stories"
+                class="poem-title-icon"
+              />
               {{ poem.name }}
             </b-card-title>
             <b-card-text>

@@ -20,7 +20,10 @@
         >
           <div class="quote-card">
             <div class="quote-banner">
-              <i class="material-icons quote-banner-icon">format_quote</i>
+              <app-icon
+                name="format_quote"
+                class="quote-banner-icon"
+              />
             </div>
             <div class="quote-body">
               <span class="open-mark">&ldquo;</span>

@@ -17,28 +17,19 @@
           to="/"
           class="btn nf-btn"
         >
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >home</i> Home
+          <app-icon name="home" /> Home
         </b-link>
         <b-link
           to="/projects"
           class="btn nf-btn"
         >
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >all_inbox</i> Projects
+          <app-icon name="all_inbox" /> Projects
         </b-link>
         <b-link
           to="/poems"
           class="btn nf-btn"
         >
-          <i
-            aria-hidden="true"
-            class="material-icons"
-          >import_contacts</i> Poems
+          <app-icon name="import_contacts" /> Poems
         </b-link>
       </div>
     </b-card>

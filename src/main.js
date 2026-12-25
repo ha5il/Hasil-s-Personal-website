@@ -21,6 +21,7 @@ import {
   vBTooltip,
 } from 'bootstrap-vue-next'
 import App from './App.vue'
+import AppIcon from './components/AppIcon.vue'
 import router from './router'
 
 import './assets/fonts/fonts.css'
@@ -40,6 +41,7 @@ const components = {
   BProgress, BProgressBar, BRow, BTooltip,
 }
 Object.entries(components).forEach(([name, component]) => app.component(name, component))
+app.component('AppIcon', AppIcon)
 // Directive export names drop the leading 'v': vBTooltip -> used as v-b-tooltip
 app.directive('BTooltip', vBTooltip)
 
