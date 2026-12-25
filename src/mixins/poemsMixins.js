@@ -407,7 +407,7 @@ export const poemsMixins = {
                     returnData = poem.name;
                 }
             });
-            return `${returnData} – a poem by Hasil Paudyal`;
+            return `${returnData} | Poem by Hasil Paudyal`;
         },
         getPoemPageDescription(poemId) {
             let returnData = null;

@@ -131,7 +131,7 @@ export const quotesMixins = {
                 excerpt = returnData.substr(0, 50);
                 excerpt = excerpt.substr(0, Math.min(excerpt.length, excerpt.lastIndexOf(" "))) + '…';
             }
-            return `“${excerpt}” – a quote by Hasil Paudyal`;
+            return `“${excerpt}” | Quote by Hasil Paudyal`;
         },
         getQuotePageDescription(quoteId) {
             let returnData = null;

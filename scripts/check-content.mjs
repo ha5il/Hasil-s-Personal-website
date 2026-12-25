@@ -1,4 +1,4 @@
-// Content consistency checker — runs in CI before every deploy (and locally
+// Content consistency checker: runs in CI before every deploy (and locally
 // via `npm run check`). Catches the classes of drift documented in AGENTS.md:
 //
 //   1. sitemap.xml entries whose slug doesn't exactly match the data's urlSlug
@@ -121,4 +121,4 @@ if (problems.length) {
   for (const p of problems) console.error(`  - ${p}`)
   process.exit(1)
 }
-console.log(`✓ Content check passed — ${projects.length} projects, ${quotes.length} quotes, ${poems.length} poems, ${allTechs.size} techs, ${sitemapPaths.length} sitemap URLs.`)
+console.log(`✓ Content check passed: ${projects.length} projects, ${quotes.length} quotes, ${poems.length} poems, ${allTechs.size} techs, ${sitemapPaths.length} sitemap URLs.`)

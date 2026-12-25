@@ -1,8 +1,8 @@
-# Contact-form relay Worker — see contact-worker.js and README.md.
+# Contact-form relay Worker, see contact-worker.js and README.md.
 # Deploy: cd worker && npx wrangler deploy
 #
 # The destination email is a SECRET (npx wrangler secret put CONTACT_TO),
-# never written in this file — keeping it out of the public repo.
+# never written in this file, keeping it out of the public repo.
 
 name = "hasil-contact"
 main = "contact-worker.js"

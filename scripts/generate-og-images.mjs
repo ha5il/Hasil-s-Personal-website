@@ -1,7 +1,7 @@
 // Generates a branded 1200×630 Open Graph card for every project into
 // dist/og/project-<id>.jpg. Runs as part of `npm run build:seo` (after
 // `vite build`), reusing the same headless Chrome as the prerenderer, so the
-// images are a build artifact — nothing is committed to the repo.
+// images are a build artifact: nothing is committed to the repo.
 //
 // Project.vue points og:image at /og/project-<id>.jpg; social crawlers then
 // get a per-project card instead of the generic og-image.jpg.

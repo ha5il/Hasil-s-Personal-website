@@ -1,11 +1,11 @@
 {
   "/": {
-    "hash": "42074c709d0c40139f09c43e2451c6f676580df5",
-    "lastmod": "2026-11-09"
+    "hash": "5ff47e1a512f19ca7a321ad56d83cd616d11ffdb",
+    "lastmod": "2026-12-25"
   },
   "/projects": {
-    "hash": "c233cc252228f6dd96e3bf90b99c6d58a8818782",
-    "lastmod": "2026-11-09"
+    "hash": "0d59afd2a841fdf66c6f7b47a2d8d13a064eb0bf",
+    "lastmod": "2026-12-25"
   },
   "/quotes": {
     "hash": "c02c25933e188b0c73b6e6b66095bcde41016f8c",
@@ -16,8 +16,8 @@
     "lastmod": "2026-11-09"
   },
   "/hire-Hasil": {
-    "hash": "376ce6d25a1ad50fb8030f9a958774170169620d",
-    "lastmod": "2026-11-09"
+    "hash": "e7612b85697e53268bfd1d71e82e711d48536ebc",
+    "lastmod": "2026-12-25"
   },
   "/project/1/ktmretail-jockey-nepal-vuejs-ecommerce-website": {
     "hash": "2ed5e75d053afe4f541b94fd7d12cf2879b92210",
@@ -44,16 +44,16 @@
     "lastmod": "2026-11-09"
   },
   "/project/7/fixolla-india-simplifying-lives-repair-mobile-tablet-laptop-online": {
-    "hash": "0a352d393c889415db3c75872af259f3a9bab6ac",
-    "lastmod": "2026-11-09"
+    "hash": "039806ee9d23628d661aecb3e86459b8e61a4e8c",
+    "lastmod": "2026-12-25"
   },
   "/project/8/rfid-limiter-arduino-uno-limiting-scans": {
-    "hash": "43cf5325014e4815e309c7a5dbd2a5702d366f38",
-    "lastmod": "2026-11-09"
+    "hash": "5f32889c1d729f6af3c688f3254e6f01db71e161",
+    "lastmod": "2026-12-25"
   },
   "/project/9/rabc-analyser-windows-console-app-danube-international-washer-extractor": {
-    "hash": "49786b22015eb4fcc408ae5baef19747125465cd",
-    "lastmod": "2026-11-09"
+    "hash": "a90f5d642d1ec9142314f650e445f4bafb7f3400",
+    "lastmod": "2026-12-25"
   },
   "/project/10/electrical-electricity-thief-automatic-remover-supply-line": {
     "hash": "19a4e16cbf08b3d27223bb6997d07f2f0dfcbf94",
@@ -68,48 +68,48 @@
     "lastmod": "2026-11-09"
   },
   "/project/13/limbu-english-nepali-dictionary-free-online": {
-    "hash": "6684511a7f76f4811cbef877eab61e49667a85c6",
-    "lastmod": "2026-11-09"
+    "hash": "c4553fdd914d706c6a63558a5458f9720d99df86",
+    "lastmod": "2026-12-25"
   },
   "/project/14/indigo-ink-book-publisher-nepal": {
-    "hash": "0e2d6d03f1f4e6617363236a7ad9f511a9c0b9dd",
-    "lastmod": "2026-11-09"
+    "hash": "a19944ec0c8b7afe568685f5a43bb5ba7f9590a8",
+    "lastmod": "2026-12-25"
   },
   "/project/15/employee-records-directory-laravel-vuejs": {
     "hash": "37dd8adf5e3b6f31e84cd2b273e20cade8a32b63",
     "lastmod": "2026-11-09"
   },
   "/project/16/amour-production-house-october-cms": {
-    "hash": "15aba6f311c13de19f9d59c7dbc6956769977011",
-    "lastmod": "2026-11-09"
+    "hash": "5e19a08f4fc754e35708c625f9cf0f59436fb501",
+    "lastmod": "2026-12-25"
   },
   "/project/17/reachon-digital-education-socket-vuejs-nepal": {
-    "hash": "a85c6daa3bca6c93c1defe365a089cb5b3ae83a5",
-    "lastmod": "2026-11-09"
+    "hash": "2e028ce3678087f17c1dc844665c8ee67f39d08b",
+    "lastmod": "2026-12-25"
   },
   "/project/18/nepal-discount-card-coupons": {
-    "hash": "95b3febdd32728f567d176c2e8bd1f1a9e9f3da6",
-    "lastmod": "2026-11-09"
+    "hash": "7c76c7f344c91e104d500b96aa9153226daaa62d",
+    "lastmod": "2026-12-25"
   },
   "/project/19/short-vids-videos-make-your-day": {
-    "hash": "b41752f46fea5f863fe91e7d1367d6b0c8217f0d",
-    "lastmod": "2026-11-09"
+    "hash": "c4e60e0ca07026b5a4320c340a61c9f5bdb99efd",
+    "lastmod": "2026-12-25"
   },
   "/project/20/strata-tender-management": {
     "hash": "43c6afeb35bff678d04c421ae4d8404c6e3dcbe7",
     "lastmod": "2026-11-09"
   },
   "/project/21/community-events": {
-    "hash": "4928789109133ac590725a68c4c858f5c3fd04ee",
-    "lastmod": "2026-11-09"
+    "hash": "441cb6dcd5d37eea767ffdc155496d203fc48355",
+    "lastmod": "2026-12-25"
   },
   "/project/22/voip-calls": {
-    "hash": "be59aca7290b2bf34794683a61dddb0cf61e4894",
-    "lastmod": "2026-11-09"
+    "hash": "85f925de53e0c0397f8a0382e9033ad16c618fc9",
+    "lastmod": "2026-12-25"
   },
   "/project/23/briefboard-kpi-dashboard-mobile-app": {
-    "hash": "e61db263f031335f0d3b2ea600051c79ca2b5460",
-    "lastmod": "2026-11-09"
+    "hash": "6b96ce196fd7fbfb878db0c63a8addcada37b1ad",
+    "lastmod": "2026-12-25"
   },
   "/quote/1/may-be-its-mine-bad-luck-or-yours-not-to-get-me": {
     "hash": "63a213f78e66fd84b7ed815b64d03017311234ed",
@@ -196,7 +196,7 @@
     "lastmod": "2026-11-09"
   },
   "__llms__": {
-    "hash": "6f0ba60bb887e092e1b2370519d063fdcaf39608",
-    "lastmod": "2026-11-09"
+    "hash": "b3898657cd1ec2445d31454651c7bb53af41196e",
+    "lastmod": "2026-12-25"
   }
 }

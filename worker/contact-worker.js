@@ -2,7 +2,7 @@
 //
 // Receives POST /api/contact (same-zone route, see wrangler.toml) from the
 // hire-Hasil page and forwards the message by email via Cloudflare Email
-// Routing's send_email binding — free, no third-party service.
+// Routing's send_email binding: free, no third-party service.
 //
 // PRIVACY: the destination address is deliberately NOT in this file or in
 // wrangler.toml. It lives only in the `CONTACT_TO` Worker secret
@@ -17,7 +17,7 @@ const ALLOWED_ORIGINS = new Set([
 ])
 
 // From-address must be on the zone (Email Routing requirement). It doesn't
-// need a mailbox — it only appears as the sender of the relay email.
+// need a mailbox: it only appears as the sender of the relay email.
 const FROM_ADDRESS = 'contact@hasilpaudyal.com.np'
 
 const json = (status, body) =>
@@ -39,7 +39,7 @@ export default {
 
     // The route is same-zone so browsers send no CORS preflight, but reject
     // other sites posting cross-origin anyway. (Non-browser clients omit
-    // Origin; that's fine — the honeypot + validation still apply.)
+    // Origin; that's fine, the honeypot + validation still apply.)
     const origin = request.headers.get('Origin')
     if (origin && !ALLOWED_ORIGINS.has(origin)) {
       return json(403, { ok: false, error: 'Forbidden' })
@@ -59,7 +59,7 @@ export default {
     if (!name || name.length > 100) return json(422, { ok: false, error: 'Invalid name' })
     if (!isEmail(email)) return json(422, { ok: false, error: 'Invalid email' })
     if (message.length < 10 || message.length > 5000) {
-      return json(422, { ok: false, error: 'Message must be 10–5000 characters' })
+      return json(422, { ok: false, error: 'Message must be 10-5000 characters' })
     }
 
     const subject = `[hasilpaudyal.com.np] Inquiry from ${name}`

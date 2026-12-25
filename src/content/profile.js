@@ -9,7 +9,7 @@
 //   - scripts/generate-seo-files.mjs → llms.txt, llms-full.txt, sitemap.xml
 //
 // Change a fact HERE, then run `npm run generate` to refresh the public/
-// crawl files. Do NOT hand-edit llms.txt / llms-full.txt / sitemap.xml —
+// crawl files. Do NOT hand-edit llms.txt / llms-full.txt / sitemap.xml:
 // they are generated, and CI fails if they drift from this module.
 //
 // ⚠️ Architecture note for agents: this module + the generator replaced the
@@ -44,34 +44,34 @@ export const profile = {
         level: 'Bachelor of Engineering',
         school: 'New Horizon College of Engineering',
         place: 'Bangalore, India',
-        period: '2013 – 2017'
+        period: '2013 - 2017'
     },
 
-    // Short role line — Home <h1> subtitle.
+    // Short role line: Home <h1> subtitle.
     headline: 'App Development Manager · React Native & Web Developer · Electrical Engineer · Poet',
 
     // One-line site description (llms.txt header / meta-ish contexts).
     tagline:
         'Personal portfolio of Hasil Paudyal: App Development Manager, React Native / Expo developer, web developer, electrical engineer, hardware builder, and original poet. Based in Kathmandu, Nepal.',
 
-    // First-person bio — Home "Who am I?".
+    // First-person bio: Home "Who am I?".
     bioFirstPerson:
         'Not always starting from A ends you in Z, sometimes you have to continue with AA and create any word of your own. With a background in Electrical & Electronics Engineering, I have expertise in design, web development, management, electrical repair, and electronics simulation. Beyond technology, I write poems, share quotes, and experiment with cloud-based data.',
 
-    // Third-person bio — llms-full.txt Person section.
+    // Third-person bio: llms-full.txt Person section.
     bioThirdPerson:
         'Not always starting from A ends you in Z, sometimes you have to continue with AA and create any word of your own. With a background in Electrical & Electronics Engineering, Hasil has expertise in backend & API development, mobile and cloud/DevOps, web development, management, electrical repair, electronics simulation, IoT hardware, and creative writing. He writes original poems and quotes, and has built and shipped mobile apps to the App Store and Google Play.',
 
-    // First-person pitch — hire-Hasil hero/summary.
+    // First-person pitch: hire-Hasil hero/summary.
     hireSummary:
-        'From designing electrical systems and repairing international hardware in India, to building backend systems and APIs and leading app development across mobile and cloud platforms — and writing poetry in between. I bring a rare combination of technical depth, creative thinking, and real-world problem-solving.',
+        'From designing electrical systems and repairing international hardware in India, to building backend systems and APIs and leading app development across mobile and cloud platforms, I have kept writing poetry in between. I bring a rare combination of technical depth, creative thinking, and real-world problem-solving.',
 
-    // Short third-person "About" paragraph — llms.txt.
+    // Short third-person "About" paragraph: llms.txt.
     aboutThirdPerson:
-        'Hasil Paudyal is an App Development Manager at ConvergeStack (Jan 2022–present). He holds a B.E. in Electrical & Electronics Engineering from New Horizon College of Engineering, Bangalore (2013–2017). Beyond software, he builds IoT hardware, writes original poetry and quotes, and has real-world experience as a field service & sales engineer for international industrial equipment brands.',
+        'Hasil Paudyal is an App Development Manager at ConvergeStack (Jan 2022 - present). He holds a B.E. in Electrical & Electronics Engineering from New Horizon College of Engineering, Bangalore (2013 - 2017). Beyond software, he builds IoT hardware, writes original poetry and quotes, and has real-world experience as a field service & sales engineer for international industrial equipment brands.',
 
     // ------------------------------------------------------------------
-    // Career — newest first. Each entry carries every voice the site needs:
+    // Career, newest first. Each entry carries every voice the site needs:
     //   summary : third person (hire-Hasil timeline, llms files)
     //   story   : first person, may contain HTML links (Home "What do I do?")
     // ------------------------------------------------------------------
@@ -83,16 +83,16 @@ export const profile = {
             companyLabel: 'ConvergeStack',
             companyPlace: 'Kathmandu',
             companyUrl: '//www.convergestack.com/',
-            period: 'Jan 2022 – Present',
-            periodLong: 'Jan 2022 – Present',
+            period: 'Jan 2022 - Present',
+            periodLong: 'Jan 2022 - Present',
             variant: 'primary',
             tags: ['Backend & APIs', 'React Native', 'Expo', 'Swift', 'Kotlin', 'AWS', 'Cloudflare', 'CI/CD'],
             summary:
                 'Backend architecture and APIs, cloud and server management, and CI/CD with reproducible QA/staging environments. Leads cross-platform app development with React Native (Expo) and custom native modules in Swift and Kotlin (including SIP/WebRTC voice calling).',
             summaryLong:
-                'As project lead, shapes backend architecture and APIs with the team — guiding data models and algorithm implementation — and manages cloud servers and deployment. Builds cross-platform mobile apps with React Native (Expo), including custom native modules in Swift (iOS) and Kotlin (Android) for capabilities like SIP/WebRTC voice calling, and ships production-ready Android and iOS releases. Also sets up CI/CD pipelines, reproducible QA/staging environments, and internal workflow automation with self-hosted local LLMs.',
+                'As project lead, shapes backend architecture and APIs with the team, guiding data models and algorithm implementation, and manages cloud servers and deployment. Builds cross-platform mobile apps with React Native (Expo), including custom native modules in Swift (iOS) and Kotlin (Android) for capabilities like SIP/WebRTC voice calling, and ships production-ready Android and iOS releases. Also sets up CI/CD pipelines, reproducible QA/staging environments, and internal workflow automation with self-hosted local LLMs.',
             story:
-                'As project lead, I shape backend architecture and APIs with the team — guiding data models and algorithm implementation — and manage cloud servers and deployment. I build cross-platform mobile apps with React Native (Expo), including custom native modules in Swift (iOS) and Kotlin (Android) for capabilities like SIP/WebRTC voice calling, and ship production-ready Android and iOS releases. I also set up CI/CD pipelines, reproducible QA/staging environments, and internal workflow automation with self-hosted local LLMs.'
+                'As project lead, I shape backend architecture and APIs with the team, guiding data models and algorithm implementation, and manage cloud servers and deployment. I build cross-platform mobile apps with React Native (Expo), including custom native modules in Swift (iOS) and Kotlin (Android) for capabilities like SIP/WebRTC voice calling, and ship production-ready Android and iOS releases. I also set up CI/CD pipelines, reproducible QA/staging environments, and internal workflow automation with self-hosted local LLMs.'
         },
         {
             role: 'Web Developer',
@@ -101,16 +101,16 @@ export const profile = {
             companyLabel: 'View9',
             companyPlace: 'Nepal',
             companyUrl: '//view9.com.np',
-            period: 'Jan 2019 – Dec 2021',
-            periodLong: 'Jan 2019 – Dec 2021 · 2 yrs 11 mos',
+            period: 'Jan 2019 - Dec 2021',
+            periodLong: 'Jan 2019 - Dec 2021 · 2 yrs 11 mos',
             variant: 'info',
             tags: ['Laravel', 'AWS', 'PHP', 'API Integration', 'SOAP/JSON'],
             summary:
                 'Led backend development and bank/payment-gateway API integrations over SOAP and JSON with automated transaction tracking. Built fraud-detection and reporting dashboards and CMS sites; managed AWS/Laravel infrastructure and mentored junior developers.',
             summaryLong:
-                'Led backend development, integrating server-to-server APIs for banks and payment gateways — remittance, payments, and verification over SOAP and JSON — with automated transaction tracking. Built fraud-detection admin panels (such as flagging multiple signups from a single IP), reporting and analytics dashboards for courier/logistics clients, and content-managed sites for non-technical clients. Set up scheduling, queues, recurring jobs, and remote database backups on AWS and Laravel, and mentored junior teammates on server setup and production issue handling.',
+                'Led backend development, integrating server-to-server APIs for banks and payment gateways (remittance, payments, and verification over SOAP and JSON) with automated transaction tracking. Built fraud-detection admin panels (such as flagging multiple signups from a single IP), reporting and analytics dashboards for courier/logistics clients, and content-managed sites for non-technical clients. Set up scheduling, queues, recurring jobs, and remote database backups on AWS and Laravel, and mentored junior teammates on server setup and production issue handling.',
             story:
-                'I led backend development, integrating server-to-server APIs for banks and payment gateways — remittance, payments, and verification over SOAP and JSON — with automated transaction tracking. I built fraud-detection admin panels (such as flagging multiple signups from a single IP), reporting and analytics dashboards for courier/logistics clients, and content-managed sites for non-technical clients. On the operations side I set up scheduling, queues, recurring jobs, and remote database backups on AWS and Laravel, and mentored junior teammates on server setup and production issues.'
+                'I led backend development, integrating server-to-server APIs for banks and payment gateways (remittance, payments, and verification over SOAP and JSON) with automated transaction tracking. I built fraud-detection admin panels (such as flagging multiple signups from a single IP), reporting and analytics dashboards for courier/logistics clients, and content-managed sites for non-technical clients. On the operations side I set up scheduling, queues, recurring jobs, and remote database backups on AWS and Laravel, and mentored junior teammates on server setup and production issues.'
         },
         {
             role: 'Part-time Junior Android Developer',
@@ -119,8 +119,8 @@ export const profile = {
             companyLabel: 'Fixolla',
             companyPlace: 'India',
             companyUrl: '//fixolla.com',
-            period: 'Feb 2018 – Dec 2018',
-            periodLong: 'Feb 2018 – Dec 2018 · 11 mos',
+            period: 'Feb 2018 - Dec 2018',
+            periodLong: 'Feb 2018 - Dec 2018 · 11 mos',
             variant: 'success',
             tags: ['Android', 'Java', 'REST APIs'],
             summary: 'Worked on Android app and API development as part of an early-stage startup team.',
@@ -134,8 +134,8 @@ export const profile = {
             companyLabel: 'Fixolla',
             companyPlace: 'India',
             companyUrl: '//fixolla.com',
-            period: 'Sep 2017 – Feb 2018',
-            periodLong: 'Sep 2017 – Feb 2018 · 6 mos',
+            period: 'Sep 2017 - Feb 2018',
+            periodLong: 'Sep 2017 - Feb 2018 · 6 mos',
             variant: 'warning',
             tags: ['Data Scraping', 'Public Speaking', 'Research'],
             summary:
@@ -152,8 +152,8 @@ export const profile = {
             companyLabel: 'A2Z Laundry Solutions',
             companyPlace: 'India',
             companyUrl: '//a2zlaundrysolutions.com',
-            period: 'Dec 2016 – Dec 2018',
-            periodLong: 'Dec 2016 – Dec 2018 · 2 yrs 1 mo',
+            period: 'Dec 2016 - Dec 2018',
+            periodLong: 'Dec 2016 - Dec 2018 · 2 yrs 1 mo',
             variant: 'danger',
             tags: ['Hardware', 'Field Engineering', 'Sales', 'International Brands'],
             summary:
@@ -166,7 +166,7 @@ export const profile = {
     ],
 
     // ------------------------------------------------------------------
-    // Capability groups — hire-Hasil skill cards; flattened for llms files.
+    // Capability groups: hire-Hasil skill cards; flattened for llms files.
     // (The "Tech Stacks & Platforms" grid is NOT here: it auto-generates
     // from project data in HireHasil.vue.)
     // ------------------------------------------------------------------
@@ -181,16 +181,16 @@ export const profile = {
                 'Fraud-detection admin panels (e.g. flagging multiple signups from one IP)',
                 'Reporting & analytics dashboards (sales + operational reports) for courier/logistics clients',
                 'Content-managed (CMS) sites for non-technical clients',
-                'Full-stack web platforms — Vue.js front end, Laravel + AWS back end',
-                'Hybrid mobile apps in JavaScript/TypeScript — React Native (Expo) for Android & iOS',
+                'Full-stack web platforms with a Vue.js front end and Laravel + AWS back end',
+                'Hybrid mobile apps in JavaScript/TypeScript with React Native (Expo) for Android & iOS',
                 'Custom Expo native modules in Swift (iOS) and Kotlin (Android)',
                 'SIP/WebRTC voice calling via custom native modules',
                 'Apple TV apps with HomeKit integration',
                 'Serverless edge APIs with Cloudflare Workers',
                 'Self-hosted WebSocket services in PHP/Laravel',
                 'CI/CD pipelines with reproducible QA/staging environments',
-                'Container deployments — Podman, Nexus, Docker',
-                'Server automation — remote DB backups/restore, CRON jobs, queues',
+                'Container deployments with Podman, Nexus, Docker',
+                'Server automation: remote DB backups/restore, CRON jobs, queues',
                 'Self-hosted local LLMs + workflow automation (Activepieces)',
                 'Data scraping, processing, and ETL pipelines'
             ]
@@ -201,7 +201,7 @@ export const profile = {
             cols: 5,
             items: [
                 'Electrical system design & simulation (AutoCAD, MiPower)',
-                'Portable IoT devices — RFID, physical sensors, Wi-Fi',
+                'Portable IoT devices with RFID, physical sensors, Wi-Fi',
                 'Arduino-based hardware prototyping',
                 'Field service & commissioning of industrial machines',
                 'Project planning & scheduling (Primavera P6)'
@@ -212,7 +212,7 @@ export const profile = {
             icon: 'create',
             cols: 5,
             items: [
-                'Original poetry — published on this site',
+                'Original poetry, published on this site',
                 'Original quotes & reflections',
                 'Technical writing & documentation',
                 'UI/UX design with Figma and Photoshop'
@@ -235,10 +235,10 @@ export const profile = {
         }
     ],
 
-    // Categorised technologies block — llms-full.txt "Technologies & Tools".
+    // Categorised technologies block: llms-full.txt "Technologies & Tools".
     technologyCategories: {
         'Languages': 'JavaScript/TypeScript, PHP, Swift, Kotlin',
-        'Backend': 'Laravel (PHP), Node.js, Deno (also familiar with Spring Boot fundamentals — controllers, services, repositories)',
+        'Backend': 'Laravel (PHP), Node.js, Deno (also familiar with Spring Boot fundamentals: controllers, services, repositories)',
         'Frontend': 'Vue.js, jQuery, Bootstrap',
         'Mobile': 'React Native, Expo, custom native modules (Swift/iOS, Kotlin/Android), Android Studio',
         'Cloud': 'AWS (EC2, EBS, RDS, S3, Lambda, CloudWatch), Cloudflare Workers, Cloudflare Pages, Cloudflare R2',
@@ -250,11 +250,11 @@ export const profile = {
         'Engineering': 'AutoCAD, MiPower, Primavera P6'
     },
 
-    // Flat technologies paragraph — llms.txt "Technologies".
+    // Flat technologies paragraph: llms.txt "Technologies".
     technologiesSummary:
         'JavaScript/TypeScript, Vue.js, React Native, Expo, Swift, Kotlin, Laravel, PHP, Node.js, Deno, AWS (EC2, EBS, RDS, S3, Lambda, CloudWatch), Cloudflare Workers, Podman, Nexus, Docker, GitLab CI/CD, Arduino, MySQL, Firebase Firestore, Figma, AutoCAD, MiPower, Primavera P6. Familiar with Spring Boot fundamentals (controllers, services, repositories).',
 
-    // Creative-work blurb + hand-picked quotes — llms.txt.
+    // Creative-work blurb + hand-picked quotes: llms.txt.
     creativeSummary:
         'Hasil writes original poetry and quotes in English. His work blends personal philosophy, wit, and wordplay. The acrostic poem "H.A.S.I.L. P.A.U.D.Y.A.L." appears in the sidebar of his portfolio and spells out his full name.',
     selectedQuotes: [

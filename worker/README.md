@@ -27,9 +27,9 @@ Browser (hire-Hasil page)
    npx wrangler deploy
    ```
    `wrangler deploy` attaches the `/api/contact` routes from `wrangler.toml`.
-4. **Test**: submit the form on https://hasilpaudyal.com.np/hire-Hasil — the
+4. **Test**: submit the form on https://hasilpaudyal.com.np/hire-Hasil and the
    email arrives with `Reply-To` set to the sender, so replying goes straight
-   to them (from whatever address you reply with — use an alias if you want to
+   to them (from whatever address you reply with; use an alias if you want to
    keep Gmail hidden in replies too).
 
 ## Notes
@@ -38,7 +38,7 @@ Browser (hire-Hasil page)
   dropped client-side and never reach the Worker). If spam ever gets through,
   add a free WAF rate-limiting rule on `/api/contact` (dashboard → Security →
   WAF → Rate limiting rules), or ask an agent to add Turnstile.
-- The `From:` is `contact@hasilpaudyal.com.np` — it needs no mailbox; Email
+- The `From:` is `contact@hasilpaudyal.com.np`. It needs no mailbox; Email
   Routing only requires the sender domain to be on the zone.
 - Changing the recipient later: `npx wrangler secret put CONTACT_TO` again
   (the new address must also be verified in Email Routing first).

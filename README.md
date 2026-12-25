@@ -1,4 +1,4 @@
-# Hasil Paudyal — Personal Portfolio
+# Hasil Paudyal: Personal Portfolio
 
 **Live site:** [hasilpaudyal.com.np](https://hasilpaudyal.com.np)
 
@@ -20,7 +20,7 @@ A Vue 3 single-page application showcasing Hasil's work as an App Development Ma
 
 | Branch | Description |
 |---|---|
-| `vue` | **Current** — Vue 3 + Vite (active development) |
+| `vue` | **Current**: Vue 3 + Vite (active development) |
 | `master` | Legacy Laravel version |
 
 ## Getting started

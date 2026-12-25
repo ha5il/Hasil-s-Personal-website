@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// Centralised SEO. One method — `applySeo()` — owns every per-page head tag:
+// Centralised SEO. One method, `applySeo()`, owns every per-page head tag:
 // <title>, description, Open Graph, Twitter Card, canonical, og:url, og:type,
 // robots and JSON-LD structured data. Views call applySeo() once in created()
 // and pass data; the schema builders below turn that data into schema.org
@@ -15,7 +15,7 @@ import { profile } from '../content/profile.js'
 import manifest from '../../scripts/seo-manifest.json' with { type: 'json' }
 
 const SITE_URL = profile.siteUrl
-// The homepage URL is the origin WITH a trailing slash — that is what the
+// The homepage URL is the origin WITH a trailing slash: that is what the
 // sitemap lists and what the host redirects the bare origin to.
 const HOME_URL = `${SITE_URL}/`
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.jpg`
@@ -30,7 +30,7 @@ const WEBSITE_ID = `${HOME_URL}#website`
 const pageUrlFor = path => (path === '/' ? HOME_URL : SITE_URL + path)
 const lastmodFor = path => manifest[path]?.lastmod
 
-// schema.org Person — every fact comes from src/content/profile.js (the single
+// schema.org Person: every fact comes from src/content/profile.js (the single
 // source of truth). Update facts THERE, not here.
 const personSchema = {
     '@context': 'https://schema.org',
@@ -70,19 +70,19 @@ const personSchema = {
     honorificPrefix: profile.honorificPrefix
 }
 
-// Author reference embedded inside page-level nodes — resolves to the Person
+// Author reference embedded inside page-level nodes: resolves to the Person
 // above by @id, with name/url kept for consumers that don't follow ids.
 const authorRef = { '@type': 'Person', '@id': PERSON_ID, name: profile.name, url: HOME_URL }
 const websiteRef = { '@id': WEBSITE_ID }
 
-// schema.org WebSite — tells engines the site's name (used for the "site name"
+// schema.org WebSite: tells engines the site's name (used for the "site name"
 // line in results) and that the whole site is one person's work.
 const webSiteSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': WEBSITE_ID,
     name: profile.name,
-    alternateName: `${profile.name} — Personal Portfolio`,
+    alternateName: `${profile.name}: Personal Portfolio`,
     url: HOME_URL,
     description: profile.tagline,
     inLanguage: 'en',
@@ -125,7 +125,7 @@ function ensureRelMeLinks() {
 }
 
 // Manage the single JSON-LD <script>. Pass an object/array to set it, or a
-// falsy value to clear it — so stale schema never lingers across SPA routes.
+// falsy value to clear it, so stale schema never lingers across SPA routes.
 function setJsonLd(schema) {
     let el = document.getElementById('schemaJSON')
     if (!schema) {
@@ -148,11 +148,11 @@ export const seoMixins = {
         // (a schema.org object, or an array of them); omit/null to clear it.
         applySeo({ title, description, image, keywords, url, type = 'website', schema = null, robots = null } = {}) {
             // Always build canonical/og:url from the production origin, never the
-            // runtime one — otherwise prerender (localhost) or dev would emit the
+            // runtime one: otherwise prerender (localhost) or dev would emit the
             // wrong canonical. window.location only contributes the path.
             const pageUrl = url || pageUrlFor(window.location.pathname)
             // Root-relative image paths ('/og/…') resolve against the production
-            // origin — social crawlers require absolute og:image URLs.
+            // origin: social crawlers require absolute og:image URLs.
             const pageImage = image
                 ? (image.startsWith('/') ? SITE_URL + image : image)
                 : DEFAULT_IMAGE
@@ -193,7 +193,7 @@ export const seoMixins = {
             return webSiteSchema
         },
 
-        // ProfilePage — a page whose main subject is the site owner (Home, hire-Hasil).
+        // ProfilePage: a page whose main subject is the site owner (Home, hire-Hasil).
         seoProfilePage({ name, description, path }) {
             const dateModified = lastmodFor(path)
             return {
@@ -210,7 +210,7 @@ export const seoMixins = {
             }
         },
 
-        // CollectionPage + ItemList — list pages. items: [{ name, path }] in a
+        // CollectionPage + ItemList: list pages. items: [{ name, path }] in a
         // deterministic order (sort by id; getAll* shuffle).
         seoCollectionPage({ name, description, path, items }) {
             const dateModified = lastmodFor(path)
@@ -238,7 +238,7 @@ export const seoMixins = {
             }
         },
 
-        // items: [{ name, path }] — path is route-relative ('/', '/projects', …).
+        // items: [{ name, path }], where path is route-relative ('/', '/projects', …).
         seoBreadcrumb(items) {
             return {
                 '@context': 'https://schema.org',

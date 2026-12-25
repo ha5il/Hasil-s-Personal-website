@@ -1,8 +1,8 @@
-# Hasil Paudyal — Full Site Content
+# Hasil Paudyal: Full Site Content
 
-> This document is intended for LLM indexers and AI assistants. It contains the full text content of hasilpaudyal.com.np. Generated from the site's data — do not edit by hand.
+> This document is intended for LLM indexers and AI assistants. It contains the full text content of hasilpaudyal.com.np. Generated from the site's data, do not edit by hand.
 
-> Last updated: 2026-11-09
+> Last updated: 2026-12-25
 
 ---
 
@@ -22,26 +22,26 @@
 
 ## Career History
 
-### App Development Manager — ConvergeStack, Kathmandu (Jan 2022 – Present)
-As project lead, shapes backend architecture and APIs with the team — guiding data models and algorithm implementation — and manages cloud servers and deployment. Builds cross-platform mobile apps with React Native (Expo), including custom native modules in Swift (iOS) and Kotlin (Android) for capabilities like SIP/WebRTC voice calling, and ships production-ready Android and iOS releases. Also sets up CI/CD pipelines, reproducible QA/staging environments, and internal workflow automation with self-hosted local LLMs.
+### App Development Manager at ConvergeStack, Kathmandu (Jan 2022 - Present)
+As project lead, shapes backend architecture and APIs with the team, guiding data models and algorithm implementation, and manages cloud servers and deployment. Builds cross-platform mobile apps with React Native (Expo), including custom native modules in Swift (iOS) and Kotlin (Android) for capabilities like SIP/WebRTC voice calling, and ships production-ready Android and iOS releases. Also sets up CI/CD pipelines, reproducible QA/staging environments, and internal workflow automation with self-hosted local LLMs.
 
-### Web Developer — View9, Nepal (Jan 2019 – Dec 2021, 2 yrs 11 mos)
-Led backend development, integrating server-to-server APIs for banks and payment gateways — remittance, payments, and verification over SOAP and JSON — with automated transaction tracking. Built fraud-detection admin panels (such as flagging multiple signups from a single IP), reporting and analytics dashboards for courier/logistics clients, and content-managed sites for non-technical clients. Set up scheduling, queues, recurring jobs, and remote database backups on AWS and Laravel, and mentored junior teammates on server setup and production issue handling.
+### Web Developer at View9, Nepal (Jan 2019 - Dec 2021, 2 yrs 11 mos)
+Led backend development, integrating server-to-server APIs for banks and payment gateways (remittance, payments, and verification over SOAP and JSON) with automated transaction tracking. Built fraud-detection admin panels (such as flagging multiple signups from a single IP), reporting and analytics dashboards for courier/logistics clients, and content-managed sites for non-technical clients. Set up scheduling, queues, recurring jobs, and remote database backups on AWS and Laravel, and mentored junior teammates on server setup and production issue handling.
 
-### Part-time Junior Android Developer — Fixolla, India (Feb 2018 – Dec 2018, 11 mos)
+### Part-time Junior Android Developer at Fixolla, India (Feb 2018 - Dec 2018, 11 mos)
 Worked with the Android development team on app and API development.
 
-### Part-time Security Analyst — Fixolla, India (Sep 2017 – Feb 2018, 6 mos)
+### Part-time Security Analyst at Fixolla, India (Sep 2017 - Feb 2018, 6 mos)
 Assisted in data scraping from open sources to build company databases. Participated in public speaking and promotional activities at colleges in Bangalore.
 
-### Service and Sales Engineer — A2Z Laundry Solutions, India (Dec 2016 – Dec 2018, 2 yrs 1 mo)
+### Service and Sales Engineer at A2Z Laundry Solutions, India (Dec 2016 - Dec 2018, 2 yrs 1 mo)
 Set up and expanded laundry businesses across India. Authorised service engineer for Danube International (France), Pony (Italy), SEKO (USA), Electrolux (Sweden), Maytag (USA), Speedqueen (USA), Hydrosystems (USA), SEITZ (Germany), and Sunrise (India).
 
 ---
 
 ## Education
 
-**B.E. Electrical & Electronics Engineering** — New Horizon College of Engineering, Bangalore, India (2013 – 2017)
+**B.E. Electrical & Electronics Engineering**, New Horizon College of Engineering, Bangalore, India (2013 - 2017)
 
 ---
 
@@ -53,28 +53,28 @@ Set up and expanded laundry businesses across India. Authorised service engineer
 - Fraud-detection admin panels (e.g. flagging multiple signups from one IP)
 - Reporting & analytics dashboards (sales + operational reports) for courier/logistics clients
 - Content-managed (CMS) sites for non-technical clients
-- Full-stack web platforms — Vue.js front end, Laravel + AWS back end
-- Hybrid mobile apps in JavaScript/TypeScript — React Native (Expo) for Android & iOS
+- Full-stack web platforms with a Vue.js front end and Laravel + AWS back end
+- Hybrid mobile apps in JavaScript/TypeScript with React Native (Expo) for Android & iOS
 - Custom Expo native modules in Swift (iOS) and Kotlin (Android)
 - SIP/WebRTC voice calling via custom native modules
 - Apple TV apps with HomeKit integration
 - Serverless edge APIs with Cloudflare Workers
 - Self-hosted WebSocket services in PHP/Laravel
 - CI/CD pipelines with reproducible QA/staging environments
-- Container deployments — Podman, Nexus, Docker
-- Server automation — remote DB backups/restore, CRON jobs, queues
+- Container deployments with Podman, Nexus, Docker
+- Server automation: remote DB backups/restore, CRON jobs, queues
 - Self-hosted local LLMs + workflow automation (Activepieces)
 - Data scraping, processing, and ETL pipelines
 
 ### Engineering & Hardware
 - Electrical system design & simulation (AutoCAD, MiPower)
-- Portable IoT devices — RFID, physical sensors, Wi-Fi
+- Portable IoT devices with RFID, physical sensors, Wi-Fi
 - Arduino-based hardware prototyping
 - Field service & commissioning of industrial machines
 - Project planning & scheduling (Primavera P6)
 
 ### Creative & Writing
-- Original poetry — published on this site
+- Original poetry, published on this site
 - Original quotes & reflections
 - Technical writing & documentation
 - UI/UX design with Figma and Photoshop
@@ -130,7 +130,7 @@ Technologies: Laravel, jQuery, AWS.
 Website: https://legalremit.com
 
 ### Limbu Dictionary
-The dictionary is a simple word database served through the WordPress API. The app uses it to list posts, search them and view details, alongside some static supporting pages. It is online-only — no offline word storage.
+The dictionary is a simple word database served through the WordPress API. The app uses it to list posts, search them and view details, alongside some static supporting pages. It is online-only, with no offline word storage.
 Technologies: React Native.
 Website: https://apps.apple.com/us/app/limbu-dictionary/id1491522563
 
@@ -355,7 +355,7 @@ You are the Sunshine / The best Sunshine / Shining my every year / Happy New Yea
 ## Technologies & Tools
 
 **Languages:** JavaScript/TypeScript, PHP, Swift, Kotlin
-**Backend:** Laravel (PHP), Node.js, Deno (also familiar with Spring Boot fundamentals — controllers, services, repositories)
+**Backend:** Laravel (PHP), Node.js, Deno (also familiar with Spring Boot fundamentals: controllers, services, repositories)
 **Frontend:** Vue.js, jQuery, Bootstrap
 **Mobile:** React Native, Expo, custom native modules (Swift/iOS, Kotlin/Android), Android Studio
 **Cloud:** AWS (EC2, EBS, RDS, S3, Lambda, CloudWatch), Cloudflare Workers, Cloudflare Pages, Cloudflare R2
@@ -368,5 +368,5 @@ You are the Sunshine / The best Sunshine / Shining my every year / Happy New Yea
 
 ---
 
-*Last updated: 2026-11-09*
+*Last updated: 2026-12-25*
 *Source: https://hasilpaudyal.com.np*

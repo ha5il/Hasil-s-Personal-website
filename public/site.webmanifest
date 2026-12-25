@@ -1,7 +1,7 @@
 {
   "name": "Hasil Paudyal",
   "short_name": "Hasil",
-  "description": "Personal website of Hasil Paudyal — software projects, poetry, and quotes.",
+  "description": "Personal website of Hasil Paudyal: software projects, poetry, and quotes.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

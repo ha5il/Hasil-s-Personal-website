@@ -295,7 +295,7 @@ const projects = [
             titleIcon: 'code',
             lists: [{
                 badge: 'Feature',
-                text: 'Android app with courier-style repair tracking — dropped at repair center, technician assigned, repaired, out for delivery.'
+                text: 'Android app with courier-style repair tracking: dropped at repair center, technician assigned, repaired, out for delivery.'
             }, {
                 badge: 'Feature',
                 text: 'API'
@@ -328,7 +328,7 @@ const projects = [
                     text: 'Usually RFID cards are used for authorizing by knowing the identity of the carrier. I built the device with an option to limit the number of authorizations to the individual cardholder. After (n) number of scans, the device revokes the access unless re-authorized by system head.'
                 },
                 {
-                    text: 'It was a proof-of-concept I developed at my first employer, a laundry machine sales and service company. Laundry customers get an RFID card that tracks their wash history — for example hostel residents get 3 free washes per month, and the device enforces that limit.'
+                    text: 'It was a proof-of-concept I developed at my first employer, a laundry machine sales and service company. Laundry customers get an RFID card that tracks their wash history. For example, hostel residents get 3 free washes per month, and the device enforces that limit.'
                 }
             ],
         }, {
@@ -369,7 +369,7 @@ const projects = [
                     text: 'Danube International Washer-Extractor keeps the record of washes done in the machine with the timestamp. The app is made to calculate total kgs of washes done by machine to report the laundry owner so that he can cross-check it with revenue collected.'
                 },
                 {
-                    text: 'The washer exposes its debugging log files and wash records over a USB port. The app parses those logs into a readable wash history so the owner can cross-check it against the offline register the manager maintains — if 100 kg was washed but only 80 kg recorded, the missing revenue is now visible.'
+                    text: 'The washer exposes its debugging log files and wash records over a USB port. The app parses those logs into a readable wash history so the owner can cross-check it against the offline register the manager maintains. If 100 kg was washed but only 80 kg recorded, the missing revenue is now visible.'
                 }
             ],
         }, {
@@ -547,7 +547,7 @@ const projects = [
             titleIcon: 'assignment',
             paragraphs: [
                 {
-                    text: 'The dictionary is a simple word database served through the WordPress API. The app uses it to list posts, search them and view details, alongside some static supporting pages. It is online-only — no offline word storage.'
+                    text: 'The dictionary is a simple word database served through the WordPress API. The app uses it to list posts, search them and view details, alongside some static supporting pages. It is online-only, with no offline word storage.'
                 },
                 {
                     text: 'This was my first Expo project. Certain elements are rendered through a WebView component, while the rest of the app is straightforward API calls and native display.'
@@ -599,7 +599,7 @@ const projects = [
                     text: 'Indigo Ink book publisher comes online with a book gallery. They also have a system to publish the events they regularly organize.'
                 },
                 {
-                    text: 'The site was built for the publisher\'s printing-press business — a deliberately simple October CMS build where the gallery, events and online enquiries are all manageable by the client from the backend.'
+                    text: 'The site was built for the publisher\'s printing-press business. It is a deliberately simple October CMS build where the gallery, events and online enquiries are all manageable by the client from the backend.'
                 }
             ],
         }, {
@@ -704,7 +704,7 @@ const projects = [
                     text: 'Website built for the Production house to highlight its portfolio. Dynamic frontend allows admin to set banners, website contents, videos. The site also includes a restricted area where the visitor has to enter access code to proceed.'
                 },
                 {
-                    text: 'Built solo in October CMS with every piece of content editable by the client themselves from the backend — no developer needed for day-to-day updates.'
+                    text: 'Built solo in October CMS with every piece of content editable by the client themselves from the backend, with no developer needed for day-to-day updates.'
                 }
             ],
         }, {
@@ -742,7 +742,7 @@ const projects = [
                     text: 'ReachOn is the digital education platform with the vision to create an education system where every student has the same opportunities. Education is all about accessibility and equality but different student left their class with different level of understanding and face many problems with the current education system.'
                 },
                 {
-                    text: 'Live classes stayed on Zoom and similar tools — ReachOn focused on everything around them: assignments submitted as photo uploads, and an MCQ exam engine where teachers feed in questions and schedule exams. Questions are shuffled on every attempt, and the time a student spends on each question is tracked.'
+                    text: 'Live classes stayed on Zoom and similar tools. ReachOn focused on everything around them: assignments submitted as photo uploads, and an MCQ exam engine where teachers feed in questions and schedule exams. Questions are shuffled on every attempt, and the time a student spends on each question is tracked.'
                 }
             ],
         }, {
@@ -753,7 +753,7 @@ const projects = [
                 text: 'Backend panel to check answer sheet'
             }, {
                 badge: 'Feature',
-                text: 'MCQ exam engine — teacher-fed questions, scheduled exams, per-attempt shuffling and per-question answer-time tracking.'
+                text: 'MCQ exam engine: teacher-fed questions, scheduled exams, per-attempt shuffling and per-question answer-time tracking.'
             }, {
                 badge: 'Feature',
                 text: 'Laravel Echo for notification'
@@ -784,7 +784,7 @@ const projects = [
                     text: 'A subscription based redeem-card platform built for a client: restaurants, bars, clubs and resorts offer discounts to cardholders, and the system keeps track of every discount provided.'
                 },
                 {
-                    text: 'There was no online payment gateway — the annual card subscriptions were paid offline, so the platform tracked those payments and renewals instead.'
+                    text: 'There was no online payment gateway. The annual card subscriptions were paid offline, so the platform tracked those payments and renewals instead.'
                 }
             ],
         }, {
@@ -795,7 +795,7 @@ const projects = [
                 text: 'Bulk user registration and onboarding by admin.'
             }, {
                 badge: 'Feature',
-                text: 'Stamp-card loyalty feature for enabled merchants — e.g. buy 4 coffees and the 5th is free.'
+                text: 'Stamp-card loyalty feature for enabled merchants, e.g. buy 4 coffees and the 5th is free.'
             }, {
                 badge: 'Feature',
                 text: 'Backend usage reports showing which merchants provide the most discounts and benefits to cardholders.'
@@ -825,7 +825,7 @@ const projects = [
                     text: 'A TikTok-inspired short video sharing app built as an internal product. The backend was optimized for AWS with content caching for faster operations, and every media transcoding step was handled by the Laravel backend itself.'
                 },
                 {
-                    text: 'The app never took off — it stayed under a thousand users, so the project was eventually dropped. It remains a solid exercise in building a video pipeline end to end.'
+                    text: 'The app never took off. It stayed under a thousand users, so the project was eventually dropped. It remains a solid exercise in building a video pipeline end to end.'
                 }
             ],
         }, {
@@ -919,7 +919,7 @@ const projects = [
                 text: 'Upcoming and highlighted events feed for discovering what is happening in the community.'
             }, {
                 badge: 'Feature',
-                text: 'Deep-linked social sharing — event URLs open in the app or fall back to the event page on the website.'
+                text: 'Deep-linked social sharing: event URLs open in the app or fall back to the event page on the website.'
             }, {
                 badge: 'Feature',
                 text: 'Automatic reminder notifications a day before the event and again on the event date.'
@@ -938,7 +938,7 @@ const projects = [
             titleIcon: 'code',
             lists: [{
                 badge: 'Frontend',
-                text: 'Wrote around 70% of the mobile app and website code, including the custom UI design and animations — the trickiest part of the interface work.'
+                text: 'Wrote around 70% of the mobile app and website code, including the custom UI design and animations, which were the trickiest part of the interface work.'
             }, {
                 badge: 'Feature',
                 text: 'Implemented the real-time chat and kept notifications reliably in sync with event and chat state.'
@@ -966,7 +966,7 @@ const projects = [
                     text: 'App is used for establishing VoIP calls between users in the local network in react native, backed by an Asterisk server. A prototype for the same using WebRTC was also built.'
                 },
                 {
-                    text: 'The calls run through a commercial SIP SDK that only ships as native Android and iOS libraries, so I wrote a custom Expo module wrapping the SDK — Java on Android and Swift on iOS — to expose it to React Native.'
+                    text: 'The calls run through a commercial SIP SDK that only ships as native Android and iOS libraries, so I wrote a custom Expo module wrapping the SDK (Java on Android and Swift on iOS) to expose it to React Native.'
                 },
             ],
         }, {
@@ -985,7 +985,7 @@ const projects = [
         }]
     }, {
         name: "BriefBoard",
-        tagLine: "Your key metrics at a glance — a premium mobile KPI dashboard.",
+        tagLine: "Your key metrics at a glance in a premium mobile KPI dashboard.",
         coverImage: "/project/briefboard.jpg",
         type: "it",
         urlSlug: "briefboard-kpi-dashboard-mobile-app",
@@ -1016,7 +1016,7 @@ const projects = [
                 text: 'Home and Lock Screen widgets (Today\'s Snapshot, Alerts Overview, Target Progress Ring)'
             }, {
                 badge: 'Feature',
-                text: 'Morning Brief — daily scheduled summaries with 1-3 recommended priority actions'
+                text: 'Morning Brief: daily scheduled summaries with 1-3 recommended priority actions'
             }, {
                 badge: 'Feature',
                 text: 'Smart threshold alerts when metrics shift significantly'
@@ -1083,14 +1083,14 @@ export const projectsMixins = {
                     return 'dark';
             }
         },
-        // "<name> – <tagLine> | Hasil Paudyal", dropping the tagline when the
+        // "<name>: <tagLine> | Hasil Paudyal", dropping the tagline when the
         // result would overrun what result pages display (~65 chars).
         getProjectPageTitle(projectId) {
             const project = projects.find(p => p.id == projectId);
             if (!project) return 'Project | Hasil Paudyal';
             const base = `${project.name} | Hasil Paudyal`;
             const tagLine = (project.tagLine || '').replace(/[.!]+$/, '');
-            const withTag = `${project.name} – ${tagLine} | Hasil Paudyal`;
+            const withTag = `${project.name}: ${tagLine} | Hasil Paudyal`;
             return tagLine && withTag.length <= 65 ? withTag : base;
         },
         getProjectPageDescription(projectId) {

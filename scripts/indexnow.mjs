@@ -8,7 +8,7 @@
 //
 // The key is NOT a secret: IndexNow verifies ownership by fetching
 // https://<host>/<key>.txt, so the key file lives in public/ and is committed.
-// Run after `wrangler pages deploy` — the key file must already be live.
+// Run after `wrangler pages deploy`: the key file must already be live.
 
 import { readFile, readdir } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'

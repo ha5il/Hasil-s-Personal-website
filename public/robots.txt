@@ -1,13 +1,13 @@
 Sitemap: https://hasilpaudyal.com.np/sitemap.xml
 
-# All crawlers welcome — public portfolio.
+# All crawlers welcome: public portfolio.
 # Content-Signal (contentsignals.org): this site may be used for search,
 # for AI answers (ai-input) and for AI training (ai-train).
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
-# AI / LLM crawlers and assistant fetchers — explicitly allowed
+# AI / LLM crawlers and assistant fetchers, explicitly allowed
 User-agent: GPTBot
 Allow: /
 
